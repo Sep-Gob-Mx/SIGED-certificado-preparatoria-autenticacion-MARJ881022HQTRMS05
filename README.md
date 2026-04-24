@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MARJ881022HQTRMS05
+MARJ881022HQTRMS05
